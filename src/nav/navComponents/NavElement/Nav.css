@@ -1,0 +1,21 @@
+.smallLogo-anime {
+  display: inline-block;
+
+  animation: zoomIn; /* referring directly to the animation's @keyframe declaration */
+  animation-duration: 150ms; /* don't forget to set a duration! */
+  animation-delay: 0s;
+}
+
+.bigLogo-anime {
+  display: inline-block;
+
+  animation: fadeIn; /* referring directly to the animation's @keyframe declaration */
+  animation-duration: 150ms; /* don't forget to set a duration! */
+  animation-delay: 0s;
+}
+
+.searchContianer-anime {
+  animation: fadeInLeft; /* referring directly to the animation's @keyframe declaration */
+  animation-duration: 150ms; /* don't forget to set a duration! */
+  animation-delay: 0s;
+}
